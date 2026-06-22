@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ATS Score Checker</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="workspace">
+        <header class="topbar">
+          <div class="hero-copy">
+            <p class="eyebrow">Resume intelligence</p>
+            <h1>ATS Resume Score Checker</h1>
+            <p class="subtitle">Upload your resume and get an instant score with practical improvement suggestions.</p>
+            <div class="hero-metrics" aria-label="Report highlights">
+              <span><strong>6</strong> scoring signals</span>
+              <span><strong>3</strong> priority fixes</span>
+              <span><strong>AI</strong> suggestions</span>
+            </div>
+          </div>
+          <div class="analytics-strip" id="analyticsStrip">
+            <span>Total scans: 0</span>
+            <span>Average score: 0</span>
+          </div>
+        </header>
+
+        <section class="input-grid">
+          <form class="panel input-panel" id="atsForm">
+            <div class="upload-visual" aria-hidden="true">
+              <div class="resume-card">
+                <span></span>
+                <span></span>
+                <span></span>
+                <strong>ATS</strong>
+              </div>
+              <div class="scan-line"></div>
+            </div>
+
+            <label class="field">
+              <span>Resume file</span>
+              <span class="file-drop">
+                <input id="resumeFile" type="file" accept=".txt,.pdf,.docx" required>
+                <span class="file-icon" aria-hidden="true">+</span>
+                <span>
+                  <strong id="fileName">Choose a resume</strong>
+                  <small>TXT works best. PDF and DOCX are supported with basic extraction.</small>
+                </span>
+              </span>
+            </label>
+
+            <button class="primary-action" type="submit">
+              Check ATS Score
+            </button>
+
+            <div class="feature-list">
+              <span>Section check</span>
+              <span>Skill detection</span>
+              <span>Impact scoring</span>
+            </div>
+
+            <p class="helper-text">Best results use a text-based resume. PDF and DOCX support is basic in this dependency-free MVP.</p>
+          </form>
+
+          <section class="panel report-panel" id="reportPanel">
+            <div class="empty-state">
+              <h2>Your ATS report will appear here</h2>
+              <p>Upload a resume and run the scan to see your score, strengths, and priority fixes.</p>
+            </div>
+          </section>
+        </section>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

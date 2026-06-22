@@ -1,0 +1,11 @@
+{
+  "totalScans": 3,
+  "averageScore": 42,
+  "commonPriorityFixes": {
+    "Add both email and phone details near the top of the resume.": 3,
+    "Include a LinkedIn profile or portfolio link to strengthen contact readiness.": 3,
+    "Add a concise professional summary tailored to your target role.": 3,
+    "Add a dedicated skills section with role-relevant keywords.": 3,
+    "Use achievement-focused bullet points under experience and projects.": 3
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "ats-score-checker",
+  "version": "1.0.0",
+  "description": "A modular ATS resume score checking website.",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js"
+  },
+  "keywords": [
+    "ats",
+    "resume",
+    "score",
+    "career"
+  ],
+  "author": "",
+  "license": "MIT"
+}
